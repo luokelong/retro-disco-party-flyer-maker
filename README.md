@@ -6,6 +6,10 @@
 
 Design eye-catching vintage risograph disco party flyers and handouts right in your browser—no graphic design software needed. **Retro Disco Party Flyer Maker** pairs pure-vector stippled disco ball and champagne flute artwork with customizable two-line headlines, vibe taglines, event date and start time, an optional venue and admission bar, multi-up sheet layouts, and curated print themes ready for razor-sharp home or print-shop PDF export.
 
+Visit [https://printreadytool.com/tools/retro-disco-party-flyer-maker](https://printreadytool.com/tools/retro-disco-party-flyer-maker) to try out online tool.
+
+![Retro Disco Party Flyer Maker](https://static.printreadytool.com/tool-preview/1798422682911-ntq5eb.png)
+
 ## Key Features
 
 - **100% Pure-Vector Risograph Artwork** — Every mirror facet on the disco ball, stipple shading dot, bubbling champagne flute, starburst sparkle, and bold condensed letter exports as crisp vector paths and typography with zero blurry pixels at any print DPI.
@@ -19,29 +23,29 @@ Design eye-catching vintage risograph disco party flyers and handouts right in y
 
 ### Print Themes
 
-| Theme | Tier | Visual Style | Best For |
-| --- | --- | --- | --- |
-| **Ink Saver** | Free | Crisp black risograph stipple ink on pure white paper | Fast home printing, wheatpaste flyers, and low-ink black-and-white runs |
-| **Cobalt Riso** | Pro | Signature deep cobalt blue stipple ink on warm archival off-white paper | Classic indie club posters, cocktail nights, and retro risograph prints |
-| **Crimson Velvet** | Pro | Cherry crimson stipple ink with editorial serif headlines on warm cream stock | Lounge parties, Valentine or anniversary socials, and vinyl DJ nights |
-| **Midnight Gold** | Pro | Deep midnight poster background with radiant warm gold and ivory vector ink | New Year's Eve parties, VIP rooftop invites, and after-hours disco nights |
+| Theme              | Tier | Visual Style                                                                  | Best For                                                                  |
+| ------------------ | ---- | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| **Ink Saver**      | Free | Crisp black risograph stipple ink on pure white paper                         | Fast home printing, wheatpaste flyers, and low-ink black-and-white runs   |
+| **Cobalt Riso**    | Pro  | Signature deep cobalt blue stipple ink on warm archival off-white paper       | Classic indie club posters, cocktail nights, and retro risograph prints   |
+| **Crimson Velvet** | Pro  | Cherry crimson stipple ink with editorial serif headlines on warm cream stock | Lounge parties, Valentine or anniversary socials, and vinyl DJ nights     |
+| **Midnight Gold**  | Pro  | Deep midnight poster background with radiant warm gold and ivory vector ink   | New Year's Eve parties, VIP rooftop invites, and after-hours disco nights |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier downloads using **Ink Saver** include a subtle centered `PrintReadyTool.com` footer credit; Pro members and Pro themes export completely watermark-free.
 
 ### Sheet Layouts
 
-| Layout | Cards Per Sheet | Orientation | Optional Trim Guides |
-| --- | --- | --- | --- |
-| **1-Up Poster** *(Default)* | 1 full-page poster | Portrait | Full-sheet safe margin |
-| **2-Up Flyers** | 2 half-page handbills | Upright horizontal halves | Horizontal dashed trim line & edge ticks |
-| **4-Up Cards** | 4 mini party invites | 2×2 upright portrait grid | Horizontal & vertical dashed cut lines + center crosshair |
+| Layout                      | Cards Per Sheet       | Orientation               | Optional Trim Guides                                      |
+| --------------------------- | --------------------- | ------------------------- | --------------------------------------------------------- |
+| **1-Up Poster** _(Default)_ | 1 full-page poster    | Portrait                  | Full-sheet safe margin                                    |
+| **2-Up Flyers**             | 2 half-page handbills | Upright horizontal halves | Horizontal dashed trim line & edge ticks                  |
+| **4-Up Cards**              | 4 mini party invites  | 2×2 upright portrait grid | Horizontal & vertical dashed cut lines + center crosshair |
 
 ### Paper Sizes
 
-| Paper Size | Physical Dimensions | Print Points | Safe Inner Margin |
-| --- | --- | --- | --- |
-| **US Letter** *(Default)* | 8.5 × 11 in | 612 × 792 pt | 36 pt (0.5 in) on all sides |
-| **A4** | 210 × 297 mm | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
+| Paper Size                | Physical Dimensions | Print Points       | Safe Inner Margin             |
+| ------------------------- | ------------------- | ------------------ | ----------------------------- |
+| **US Letter** _(Default)_ | 8.5 × 11 in         | 612 × 792 pt       | 36 pt (0.5 in) on all sides   |
+| **A4**                    | 210 × 297 mm        | 595.28 × 841.89 pt | 36 pt (~12.7 mm) on all sides |
 
 ## How to Use
 
@@ -60,21 +64,27 @@ Design eye-catching vintage risograph disco party flyers and handouts right in y
 ## Frequently Asked Questions
 
 ### Why does a vector PDF print sharper than a PNG or JPG flyer?
+
 Every stipple dot, disco ball facet, champagne bubble, and letterform is stored as crisp mathematical vector geometry instead of pixels, ensuring razor-sharp edges whether you print on a home inkjet or a commercial laser press.
 
 ### Can I remove the bottom venue and admission bar?
+
 Yes. Simply delete the text inside **Venue & Admission (Optional)** and the divider rule and bottom line automatically disappear, giving you the pure minimalist poster look.
 
 ### How do I trim 2-Up Flyers or 4-Up Cards neatly?
+
 Leave **Show dashed trim guides** checked under **2. Sheet Layout**, print your PDF at **100% / Actual Size**, and cut directly along the dashed lines with a paper trimmer or ruler and craft knife.
 
 ### Can I preview Pro themes before upgrading?
+
 Yes. You can freely switch to **Cobalt Riso**, **Crimson Velvet**, or **Midnight Gold**, edit all text, and inspect the full live preview before downloading with Pro access—or switch back to **Ink Saver** for free export.
 
 ### Does the printed flyer have a watermark?
+
 Free-tier exports using the free **Ink Saver** theme include a small, centered `PrintReadyTool.com` credit in the bottom margin. Pro members export watermark-free across all themes, and Pro themes never include a watermark.
 
 ### Will my party details stay saved if I refresh the page?
+
 Yes. Your headlines, event details, layout choice, cut-guide preference, paper size, and theme selection save automatically in your browser so you can pick up right where you left off.
 
 ## Keywords
