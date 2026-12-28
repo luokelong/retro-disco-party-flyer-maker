@@ -1,0 +1,8 @@
+{
+  "name": "Retro Disco Party Flyer Maker",
+  "description": "Customize retro risograph disco party flyers with editable headlines, event details, multi-up layouts, and vector print themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
